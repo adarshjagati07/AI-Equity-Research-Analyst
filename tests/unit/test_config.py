@@ -6,7 +6,7 @@ from app.core.config import Settings
 
 @pytest.fixture(autouse=True)
 def clean_env(monkeypatch: pytest.MonkeyPatch) -> None:
-    for name in ("APP_ENV", "LOG_LEVEL"):
+    for name in ("APP_ENV", "LOG_LEVEL", "DATABASE_URL"):
         monkeypatch.delenv(name, raising=False)
 
 
@@ -38,3 +38,9 @@ def test_invalid_value_is_rejected(monkeypatch: pytest.MonkeyPatch) -> None:
 def test_env_example_loads() -> None:
     # Also proves that the Compose-only names in the shared file are ignored.
     assert Settings(_env_file=".env.example").app_env == "local"
+
+
+def test_database_url_is_not_printed(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("DATABASE_URL", "postgresql://user:hunter2@host/db")
+
+    assert "hunter2" not in repr(Settings(_env_file=None))

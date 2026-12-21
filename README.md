@@ -2,13 +2,13 @@
 
 Answers questions about Indian listed companies from their public filings, with every number cited to a document and page.
 
-> **Status:** in development. The repo skeleton is in place; ingestion, the agent and evals are being built next.
+> **Status:** in development. The repo skeleton and database schema are in place; ingestion, the agent and evals are being built next.
 
 **Demo:** TBD
 
 ## Architecture
 
-Diagram: TBD
+System diagram: TBD. Database: [ER diagram](docs/architecture/schema.md).
 
 ## How a question is answered
 
@@ -26,16 +26,19 @@ TBD (measured, not estimated)
 
 - [0001: Repo tooling](docs/decisions/0001-repo-tooling.md)
 - [0002: Embedding model](docs/decisions/0002-embedding-model.md), with [measurements](docs/ablations/0002-embedding-model/README.md)
+- [0003: Database schema](docs/decisions/0003-database-schema.md)
 
 ## Run locally
 
 Needs [uv](https://docs.astral.sh/uv/) and Docker with Compose.
 
 ```bash
-cp .env.example .env        # then replace the placeholder passwords
-docker compose up -d        # Postgres + pgvector, MinIO
+cp .env.example .env            # then replace the placeholder passwords
+docker compose up -d --wait     # Postgres + pgvector, MinIO
 uv sync
-uv run pytest
+uv run alembic upgrade head     # create the tables
+uv run pytest                   # unit tests, no database needed
+uv run pytest tests/integration # needs Postgres; uses its own temporary databases
 uv run uvicorn app.main:app --reload
 curl http://localhost:8000/health
 ```

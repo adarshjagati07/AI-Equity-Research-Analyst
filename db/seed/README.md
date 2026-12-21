@@ -1,1 +1,1 @@
-Seed data: companies, company aliases and metric aliases (M1-M2).
+Seed data: companies and company aliases (M2), metrics and metric aliases (M4).

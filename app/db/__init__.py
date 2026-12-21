@@ -1,1 +1,1 @@
-"""SQLAlchemy models and sessions (M1)."""
+"""SQLAlchemy models and engine."""
