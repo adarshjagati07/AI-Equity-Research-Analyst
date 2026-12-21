@@ -25,6 +25,7 @@ TBD (measured, not estimated)
 ## Design decisions
 
 - [0001: Repo tooling](docs/decisions/0001-repo-tooling.md)
+- [0002: Embedding model](docs/decisions/0002-embedding-model.md), with [measurements](docs/ablations/0002-embedding-model/README.md)
 
 ## Run locally
 
