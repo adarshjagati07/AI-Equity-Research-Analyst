@@ -21,7 +21,7 @@ from sqlalchemy import (
     func,
     text,
 )
-from sqlalchemy.dialects.postgresql import JSONB
+from sqlalchemy.dialects.postgresql import ARRAY, JSONB
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 EMBEDDING_DIMENSIONS = 384  # bge-small-en-v1.5, ADR 0002
@@ -48,6 +48,7 @@ class Base(DeclarativeBase):
         Decimal: Numeric,  # exact, never a float
         dict[str, Any]: JSONB,
         list[dict[str, Any]]: JSONB,
+        list[str]: ARRAY(Text),
     }
 
 
@@ -104,12 +105,33 @@ class Document(Base):
 
 class Page(Base):
     __tablename__ = "pages"
-    __table_args__ = (CheckConstraint("page_number >= 1", name="page_number"),)
+    __table_args__ = (
+        CheckConstraint("page_number >= 1", name="page_number"),
+        CheckConstraint(
+            "text_method IN ('embedded', 'repaired', 'ocr', 'none')", name="text_method"
+        ),
+        CheckConstraint(
+            "issues <@ ARRAY['no_text', 'ocr_layer', 'garbled_digits', 'broken_spacing', "
+            "'malformed_number', 'blank']",
+            name="issues",
+        ),
+        CheckConstraint("unreadable_numbers >= 0", name="unreadable_numbers"),
+        CheckConstraint(
+            "(ocr_engine IS NOT NULL) = (text_method IN ('ocr', 'repaired'))",
+            name="ocr_has_engine",
+        ),
+    )
 
     document_id: Mapped[int] = mapped_column(ForeignKey("documents.id"), primary_key=True)
     # Position in the PDF, not the number printed on the page: it is what a link can open.
     page_number: Mapped[int] = mapped_column(primary_key=True)
     text: Mapped[str]
+    # Numbers on 'ocr' and 'repaired' pages are unverified until M4 confirms them (ADR 0005).
+    text_method: Mapped[str]
+    issues: Mapped[list[str]]  # what was wrong with the PDF's own text
+    unreadable_numbers: Mapped[int]  # how many were replaced by "[unreadable]"
+    ocr_engine: Mapped[str | None]
+    parser_version: Mapped[str]
 
 
 class Chunk(Base):

@@ -1,0 +1,406 @@
+set,file,page,reading,measure,value
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@200,seconds,0.43
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@200,seconds,0.46
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@200,seconds,3.87
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@300,seconds,0.54
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@300,seconds,0.46
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@300,seconds,3.62
+build,RELIANCE_FY2026_Q4_quarterly_results,14,embedded,right,96
+build,RELIANCE_FY2026_Q4_quarterly_results,14,embedded,wrong,22
+build,RELIANCE_FY2026_Q4_quarterly_results,14,embedded,wrong_values,1 1 1 1 1 1 1 104637 123 162 175 2 2 2 28 41 5 5 75675 8 8 9
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@200,right,86
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@200,wrong,47
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@200,wrong_values,-14937 -2 -243 -3204 -48124 -578 -832 -8879 -904 01 1074174 128986 141004 159260 16974 22 24289 244743 2795 28669 3 30818 3136 3308 3624 37631 4 407347 4075675 4175919 423162 43479 4394 44 4404637 49998 7 7 7.6841 8 8 8 8 8 80402 825290 882
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@200,right,146
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@200,wrong,14
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@200,wrong_values,-14 -623 002 128 14 26 3 4 4 447 621 669 808 985
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@200,right,159
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@200,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@200,wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@300,right,95
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@300,wrong,31
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@300,wrong_values,-18 -22 -8178 -837 0 11664 123462 141004 17 17818 189289 193 2 2 22 244743 3136 3624 4 43479 443401 447 5 62 8 8 87688 8785 8929 9306 984475
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@300,right,134
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@300,wrong,6
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@300,wrong_values,-14 26 3 621 623 669
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@300,right,159
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@300,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@300,wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@cleaned,right,138
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@cleaned,wrong,23
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tesseract@cleaned,wrong_values,11664 144001 1619 2 2 2 22280 23569 25 3136 4075675 4104637 423162 428 45369 459289 594 8 87688 893 898 94808 985
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@cleaned,right,151
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@cleaned,wrong,5
+build,RELIANCE_FY2026_Q4_quarterly_results,14,vision@cleaned,wrong_values,068 101 303 443 585
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@300 + any of: vision,right,157
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@300 + any of: vision,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@300 + any of: vision,wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@300 + any of: tesseract,right,146
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@300 + any of: tesseract,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,14,rapidocr@300 + any of: tesseract,wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,14,"rapidocr@300 + any of: vision, tesseract",right,159
+build,RELIANCE_FY2026_Q4_quarterly_results,14,"rapidocr@300 + any of: vision, tesseract",wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,14,"rapidocr@300 + any of: vision, tesseract",wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,14,embedded + rapidocr@300,right,95
+build,RELIANCE_FY2026_Q4_quarterly_results,14,embedded + rapidocr@300,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,14,embedded + rapidocr@300,wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@200,seconds,0.42
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@200,seconds,0.42
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@200,seconds,3.2
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@300,seconds,0.5
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@300,seconds,0.44
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@300,seconds,3.43
+build,RELIANCE_FY2026_Q4_quarterly_results,28,embedded,right,54
+build,RELIANCE_FY2026_Q4_quarterly_results,28,embedded,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,28,embedded,wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@200,right,61
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@200,wrong,20
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@200,wrong_values,-444724 -70 -998 10105 129453 162325 2 2 2 24374 42395 43854 667163 69 7 8 81040 833 946852 95045
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@200,right,84
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@200,wrong,8
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@200,wrong_values,069 16005 4 43 467 5 851 940
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@200,right,88
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@200,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@200,wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@300,right,40
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@300,wrong,15
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@300,wrong_values,-5 162326 2348 3 3 3109 4217 45045 5 54 567163 81269 824105 84076 846852
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@300,right,87
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@300,wrong,2
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@300,wrong_values,5 940
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@300,right,89
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@300,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@300,wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@cleaned,right,66
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@cleaned,wrong,28
+build,RELIANCE_FY2026_Q4_quarterly_results,28,tesseract@cleaned,wrong_values,-1794 14174 162325 18864 2 2 232 279681 282 3367 4028 42395 4333 43854 44217 446385 45045 4610.2 46882 47105 48456 487 5 5 562 57163 872 940
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@cleaned,right,61
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@cleaned,wrong,3
+build,RELIANCE_FY2026_Q4_quarterly_results,28,vision@cleaned,wrong_values,2 568 809
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@300 + any of: vision,right,88
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@300 + any of: vision,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@300 + any of: vision,wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@300 + any of: tesseract,right,76
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@300 + any of: tesseract,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,28,rapidocr@300 + any of: tesseract,wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,28,"rapidocr@300 + any of: vision, tesseract",right,88
+build,RELIANCE_FY2026_Q4_quarterly_results,28,"rapidocr@300 + any of: vision, tesseract",wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,28,"rapidocr@300 + any of: vision, tesseract",wrong_values,
+build,RELIANCE_FY2026_Q4_quarterly_results,28,embedded + rapidocr@300,right,54
+build,RELIANCE_FY2026_Q4_quarterly_results,28,embedded + rapidocr@300,wrong,0
+build,RELIANCE_FY2026_Q4_quarterly_results,28,embedded + rapidocr@300,wrong_values,
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@200,seconds,0.53
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@200,seconds,0.44
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@200,seconds,3.8
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@300,seconds,0.61
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@300,seconds,0.46
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300,seconds,3.92
+build,RELIANCE_FY2026_Q2_quarterly_results,10,embedded,right,116
+build,RELIANCE_FY2026_Q2_quarterly_results,10,embedded,wrong,2
+build,RELIANCE_FY2026_Q2_quarterly_results,10,embedded,wrong_values,15320 2
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@200,right,59
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@200,wrong,36
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@200,wrong_values,-12638 -2 -460889 007 017 1269 14 15483 22407 24 2827 28569 29 2924 29858 406017 4074474 42472 43863 43863 444001 44416 44723 48274 69 7 7890 79 8 807558 856800 878 88486 892007 94088 9808
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@200,right,108
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@200,wrong,0
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@200,wrong_values,
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@200,right,120
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@200,wrong,0
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@200,wrong_values,
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@300,right,65
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@300,wrong,28
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@300,wrong_values,-85 106468 1074174 136 2 2 22 24260 27 284 3 40242 422 43863 44416 44723 49101 56 59 6 656800 7 7 72 7890 807558 93 980
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@300,right,111
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@300,wrong,0
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@300,wrong_values,
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300,right,120
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300,wrong,0
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300,wrong_values,
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@cleaned,right,39
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@cleaned,wrong,21
+build,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@cleaned,wrong_values,1 1 14935 15 2 2 2 22 220 25 274 28 3 3 30 3059.5 4 432206 48274 607 6129.3
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@cleaned,right,48
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@cleaned,wrong,13
+build,RELIANCE_FY2026_Q2_quarterly_results,10,vision@cleaned,wrong_values,088 1 2 210 213252 6 69 88 89 9 9 9 9
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: vision,right,112
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: vision,wrong,0
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: vision,wrong_values,
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: tesseract,right,83
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: tesseract,wrong,0
+build,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: tesseract,wrong_values,
+build,RELIANCE_FY2026_Q2_quarterly_results,10,"rapidocr@300 + any of: vision, tesseract",right,116
+build,RELIANCE_FY2026_Q2_quarterly_results,10,"rapidocr@300 + any of: vision, tesseract",wrong,0
+build,RELIANCE_FY2026_Q2_quarterly_results,10,"rapidocr@300 + any of: vision, tesseract",wrong_values,
+build,RELIANCE_FY2026_Q2_quarterly_results,10,embedded + rapidocr@300,right,116
+build,RELIANCE_FY2026_Q2_quarterly_results,10,embedded + rapidocr@300,wrong,0
+build,RELIANCE_FY2026_Q2_quarterly_results,10,embedded + rapidocr@300,wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@200,seconds,0.46
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@200,seconds,0.44
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@200,seconds,3.54
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@300,seconds,0.59
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@300,seconds,0.46
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@300,seconds,3.66
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,embedded,right,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,embedded,wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,embedded,wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@200,right,105
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@200,wrong,20
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@200,wrong_values,-116919.94 -128797.67 -1539.34 -1599.29 -19868.85 -22801.88 -256192.47 -3440.05 -366665.14 -3805.36 -42 -46986.21 -6308.75 -84160.02 -90890.01 -92340.22 19991 45821 48 64414.01
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@200,right,108
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@200,wrong,17
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@200,wrong_values,09692 1 1539.3 1539.3 2152.7 2628 2647.9 2656.87 27226971 3620.7 48031.9 6 6 896088 9 9089.3 92092
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@200,right,132
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@200,wrong,1
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@200,wrong_values,1
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@300,right,114
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@300,wrong,15
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@300,wrong_values,-116919.94 -251953.60 -33489.42 -3457.06 -366665.14 -43903.80 -64006.90 -78589.17 -82656.87 1228.88 19991 42 45821 48 617218.98
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@300,right,114
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@300,wrong,8
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@300,wrong_values,09692 226971 2692092 3620.7 48031.9 7 9 928920
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@300,right,132
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@300,wrong,1
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@300,wrong_values,1
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@cleaned,right,125
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@cleaned,wrong,6
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tesseract@cleaned,wrong_values,0524.04 1228.88 22801 5 5959.33 88
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@cleaned,right,112
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@cleaned,wrong,13
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,vision@cleaned,wrong_values,0 016902 019692 2 2012 2292 262821 2656.87 29 3620.7 6806 78959.33 9999
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@300 + any of: vision,right,126
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@300 + any of: vision,wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@300 + any of: vision,wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@300 + any of: tesseract,right,131
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@300 + any of: tesseract,wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,rapidocr@300 + any of: tesseract,wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,"rapidocr@300 + any of: vision, tesseract",right,132
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,"rapidocr@300 + any of: vision, tesseract",wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,"rapidocr@300 + any of: vision, tesseract",wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,embedded + rapidocr@300,right,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,embedded + rapidocr@300,wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,embedded + rapidocr@300,wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@200,seconds,0.35
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@200,seconds,0.41
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@200,seconds,2.58
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@300,seconds,0.49
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@300,seconds,0.44
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@300,seconds,2.87
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,embedded,right,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,embedded,wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,embedded,wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@200,right,52
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@200,wrong,20
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@200,wrong_values,-105557.65 -111218.94 -1186472.89 -1539.34 -16491.59 -2228.30 -22384.96 -22801.88 -22921.99 -252977.53 -34060.45 -52338.92 -70792.25 -7739.96 -850.64 -9000.00 -9806.00 -98947.96 1 1280216.28
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@200,right,78
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@200,wrong,4
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@200,wrong_values,0 133545.3 3805.1 9802
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@200,right,85
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@200,wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@200,wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@300,right,67
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@300,wrong,7
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@300,wrong_values,-111218.94 -117642.16 -1186472.89 -192.00 -76025.97 200707.74 67.47
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@300,right,81
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@300,wrong,2
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@300,wrong_values,3210.2 3805.1
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@300,right,85
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@300,wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@300,wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@cleaned,right,82
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@cleaned,wrong,4
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,tesseract@cleaned,wrong_values,-57.47 22801 79975.02 88
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@cleaned,right,83
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@cleaned,wrong,2
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,vision@cleaned,wrong_values,3805.1 3805.2
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@300 + any of: vision,right,84
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@300 + any of: vision,wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@300 + any of: vision,wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@300 + any of: tesseract,right,84
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@300 + any of: tesseract,wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,rapidocr@300 + any of: tesseract,wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,"rapidocr@300 + any of: vision, tesseract",right,85
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,"rapidocr@300 + any of: vision, tesseract",wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,"rapidocr@300 + any of: vision, tesseract",wrong_values,
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,embedded + rapidocr@300,right,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,embedded + rapidocr@300,wrong,0
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,embedded + rapidocr@300,wrong_values,
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@200,seconds,0.47
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@200,seconds,0.5
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@200,seconds,4.09
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@300,seconds,0.58
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@300,seconds,0.48
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@300,seconds,4.27
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,embedded,right,115
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,embedded,wrong,0
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,embedded,wrong_values,
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@200,right,72
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@200,wrong,38
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@200,wrong_values,-10880.30 -15313.63 -1616.94 -1618.59 -19595.46 -22801.88 -251953.60 -31566.79 -3197.29 -35300.75 -3759.40 -4087905 -4580.35 -49183.00 -5340.98 -738.86 -849.40 -90062.05 -9317.56 -94437.39 124583.47 127487 17030.43 17889.21 29608.73 3001.72 42572.80 44056.36 464547.92 474365.71 47708.54 58 64447.91 6710418 7344017 7344047 73905.34 8959.33
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@200,right,115
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@200,wrong,5
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@200,wrong_values,14174.51 1485.5 20849.8 28396.59 9317.5
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@200,right,119
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@200,wrong,0
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@200,wrong_values,
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@300,right,85
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@300,wrong,20
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@300,wrong_values,-849.10 10084.52 127457 134648.50 1748 3107.75 410416.66 4214554 42572.86 44056.36 4565.30 4580.35 47708 56149.24 58 6891.51 7344017 9.21 9443739 959.33
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@300,right,97
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@300,wrong,10
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@300,wrong_values,118560.6 127457.5 14174.51 27237.2 3268.8 360499.2 3759.4 4281.8 6295.1 8519.3
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@300,right,121
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@300,wrong,0
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@300,wrong_values,
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@cleaned,right,104
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@cleaned,wrong,18
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tesseract@cleaned,wrong_values,02 127457 14889.21 191408.13 2145.54 2572.80 3107.75 33714.66 3845 41056.36 5149.24 58 649.10 7344017 77 9443739 95351 959.33
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@cleaned,right,120
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@cleaned,wrong,4
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,vision@cleaned,wrong_values,118560.6 27237.2 336367.4 63309.87
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@300 + any of: vision,right,120
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@300 + any of: vision,wrong,0
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@300 + any of: vision,wrong_values,
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@300 + any of: tesseract,right,106
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@300 + any of: tesseract,wrong,0
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,rapidocr@300 + any of: tesseract,wrong_values,
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,"rapidocr@300 + any of: vision, tesseract",right,120
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,"rapidocr@300 + any of: vision, tesseract",wrong,0
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,"rapidocr@300 + any of: vision, tesseract",wrong_values,
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,embedded + rapidocr@300,right,112
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,embedded + rapidocr@300,wrong,0
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,embedded + rapidocr@300,wrong_values,
+build,TCS_FY2025_annual_report,180,tesseract@200,seconds,0.34
+build,TCS_FY2025_annual_report,180,vision@200,seconds,0.42
+build,TCS_FY2025_annual_report,180,rapidocr@200,seconds,3.38
+build,TCS_FY2025_annual_report,180,tesseract@300,seconds,0.51
+build,TCS_FY2025_annual_report,180,vision@300,seconds,0.44
+build,TCS_FY2025_annual_report,180,rapidocr@300,seconds,3.66
+build,TCS_FY2025_annual_report,180,embedded,right,52
+build,TCS_FY2025_annual_report,180,embedded,wrong,0
+build,TCS_FY2025_annual_report,180,embedded,wrong_values,
+build,TCS_FY2025_annual_report,180,tesseract@200,right,52
+build,TCS_FY2025_annual_report,180,tesseract@200,wrong,0
+build,TCS_FY2025_annual_report,180,tesseract@200,wrong_values,
+build,TCS_FY2025_annual_report,180,vision@200,right,9
+build,TCS_FY2025_annual_report,180,vision@200,wrong,0
+build,TCS_FY2025_annual_report,180,vision@200,wrong_values,
+build,TCS_FY2025_annual_report,180,rapidocr@200,right,52
+build,TCS_FY2025_annual_report,180,rapidocr@200,wrong,0
+build,TCS_FY2025_annual_report,180,rapidocr@200,wrong_values,
+build,TCS_FY2025_annual_report,180,tesseract@300,right,52
+build,TCS_FY2025_annual_report,180,tesseract@300,wrong,0
+build,TCS_FY2025_annual_report,180,tesseract@300,wrong_values,
+build,TCS_FY2025_annual_report,180,vision@300,right,9
+build,TCS_FY2025_annual_report,180,vision@300,wrong,0
+build,TCS_FY2025_annual_report,180,vision@300,wrong_values,
+build,TCS_FY2025_annual_report,180,rapidocr@300,right,52
+build,TCS_FY2025_annual_report,180,rapidocr@300,wrong,0
+build,TCS_FY2025_annual_report,180,rapidocr@300,wrong_values,
+build,TCS_FY2025_annual_report,180,tesseract@cleaned,right,52
+build,TCS_FY2025_annual_report,180,tesseract@cleaned,wrong,0
+build,TCS_FY2025_annual_report,180,tesseract@cleaned,wrong_values,
+build,TCS_FY2025_annual_report,180,vision@cleaned,right,52
+build,TCS_FY2025_annual_report,180,vision@cleaned,wrong,0
+build,TCS_FY2025_annual_report,180,vision@cleaned,wrong_values,
+build,TCS_FY2025_annual_report,180,rapidocr@300 + any of: vision,right,52
+build,TCS_FY2025_annual_report,180,rapidocr@300 + any of: vision,wrong,0
+build,TCS_FY2025_annual_report,180,rapidocr@300 + any of: vision,wrong_values,
+build,TCS_FY2025_annual_report,180,rapidocr@300 + any of: tesseract,right,52
+build,TCS_FY2025_annual_report,180,rapidocr@300 + any of: tesseract,wrong,0
+build,TCS_FY2025_annual_report,180,rapidocr@300 + any of: tesseract,wrong_values,
+build,TCS_FY2025_annual_report,180,"rapidocr@300 + any of: vision, tesseract",right,52
+build,TCS_FY2025_annual_report,180,"rapidocr@300 + any of: vision, tesseract",wrong,0
+build,TCS_FY2025_annual_report,180,"rapidocr@300 + any of: vision, tesseract",wrong_values,
+build,TCS_FY2025_annual_report,180,embedded + rapidocr@300,right,52
+build,TCS_FY2025_annual_report,180,embedded + rapidocr@300,wrong,0
+build,TCS_FY2025_annual_report,180,embedded + rapidocr@300,wrong_values,
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@200,seconds,0.52
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@200,seconds,0.45
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@200,seconds,4.21
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@300,seconds,0.61
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@300,seconds,0.47
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300,seconds,4.34
+check,RELIANCE_FY2026_Q2_quarterly_results,10,embedded,right,72
+check,RELIANCE_FY2026_Q2_quarterly_results,10,embedded,wrong,0
+check,RELIANCE_FY2026_Q2_quarterly_results,10,embedded,wrong_values,
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@200,right,38
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@200,wrong,22
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@200,wrong_values,-0 -1 -2004 -53 -6840 -6872 -789 -8849 0 0 1146 11667 3 34701 364 4 4 45150 5 8 8920 972
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@200,right,71
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@200,wrong,0
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@200,wrong_values,
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@200,right,72
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@200,wrong,0
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@200,wrong_values,
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@300,right,38
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@300,wrong,21
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@300,wrong_values,-23 -4209 -4506 -6372 -6840 -789 -8 1 2 2 2165 3 31434 31704 354 6 68 73 78 8 8
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@300,right,70
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@300,wrong,0
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@300,wrong_values,
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300,right,72
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300,wrong,0
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300,wrong_values,
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@cleaned,right,29
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@cleaned,wrong,17
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tesseract@cleaned,wrong_values,-7 -71 2 3 3 3 31194 4 4 4 4063 47 5 5 5 55 8
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@cleaned,right,35
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@cleaned,wrong,0
+check,RELIANCE_FY2026_Q2_quarterly_results,10,vision@cleaned,wrong_values,
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: vision,right,72
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: vision,wrong,0
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: vision,wrong_values,
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: tesseract,right,52
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: tesseract,wrong,0
+check,RELIANCE_FY2026_Q2_quarterly_results,10,rapidocr@300 + any of: tesseract,wrong_values,
+check,RELIANCE_FY2026_Q2_quarterly_results,10,"rapidocr@300 + any of: vision, tesseract",right,72
+check,RELIANCE_FY2026_Q2_quarterly_results,10,"rapidocr@300 + any of: vision, tesseract",wrong,0
+check,RELIANCE_FY2026_Q2_quarterly_results,10,"rapidocr@300 + any of: vision, tesseract",wrong_values,
+check,RELIANCE_FY2026_Q2_quarterly_results,10,embedded + rapidocr@300,right,72
+check,RELIANCE_FY2026_Q2_quarterly_results,10,embedded + rapidocr@300,wrong,0
+check,RELIANCE_FY2026_Q2_quarterly_results,10,embedded + rapidocr@300,wrong_values,
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@200,seconds,0.46
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@200,seconds,0.45
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@200,seconds,4.46
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@300,seconds,0.6
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@300,seconds,0.45
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@300,seconds,4.57
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,embedded,right,0
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,embedded,wrong,0
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,embedded,wrong_values,
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@200,right,108
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@200,wrong,25
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@200,wrong_values,-0.42 -1.15 -1.15 -11.21 0006.00 1761614 18663.75 18663.76 23343.66 24269.94 25193.36 26636.70 3222.64 3319.69 4 400127.48 414665.83 48771.04 49685421 56816.45 62961.29 727.51 7460.11 7675116 8899.89
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@200,right,41
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@200,wrong,6
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@200,wrong_values,17616.1 23343.6 26636.70 35222.6 601.1 765.2
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@200,right,146
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@200,wrong,2
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@200,wrong_values,118658.28 24269.94
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@300,right,107
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@300,wrong,23
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@300,wrong_values,0006.00 1761614 17883604 18663.75 18663.75 23343.66 24269.94 25193.36 26636.70 3319.69 4.24 4.91 4539.34 4539.34 468899.89 49221.05 56816.45 616.14 62961.29 7347.36 7675116 972.30 9953.80
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@300,right,53
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@300,wrong,11
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@300,wrong_values,118658.28 18653.76 19221.0 23343.6 24269.94 2506 31 35222.6 74671.2 77460.1 95168.6
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@300,right,146
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@300,wrong,2
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@300,wrong_values,118658.28 24269.94
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@cleaned,right,117
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@cleaned,wrong,23
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tesseract@cleaned,wrong_values,0006.00 1.16 118668.28 12.43 18663.75 18663.76 19221.06 19221.08 23343.66 24269.94 2609 261496.37 26193.36 26636.70 370064.65 4539.34 56816.45 57 62006.98 62961.29 70.33 767 96168.69
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@cleaned,right,141
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@cleaned,wrong,11
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,vision@cleaned,wrong_values,118668.28 18663.75 18663.76 23343.66 24269.94 26636.70 370064.65 44274.38 62961.29 90006.00 96168.69
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@300 + any of: vision,right,140
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@300 + any of: vision,wrong,2
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@300 + any of: vision,wrong_values,118658.28 24269.94
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@300 + any of: tesseract,right,133
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@300 + any of: tesseract,wrong,1
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,rapidocr@300 + any of: tesseract,wrong_values,24269.94
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,"rapidocr@300 + any of: vision, tesseract",right,137
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,"rapidocr@300 + any of: vision, tesseract",wrong,2
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,"rapidocr@300 + any of: vision, tesseract",wrong_values,118658.28 24269.94
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,embedded + rapidocr@300,right,0
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,embedded + rapidocr@300,wrong,0
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,embedded + rapidocr@300,wrong_values,

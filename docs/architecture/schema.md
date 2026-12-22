@@ -44,6 +44,11 @@ erDiagram
         int document_id PK, FK
         int page_number PK
         text text
+        text text_method "embedded, repaired, ocr or none"
+        text_array issues
+        int unreadable_numbers
+        text ocr_engine
+        text parser_version
     }
     chunks {
         bigint id PK
@@ -140,6 +145,7 @@ erDiagram
 ## How to read it
 
 - **Filing to text:** a document has pages, and a page has chunks. A chunk never crosses a page, so every citation maps to one page.
+- **How a page was read:** `text_method` says where the text came from. Numbers on `ocr` and `repaired` pages are unverified until a table sum or another filing confirms them ([ADR 0005](../decisions/0005-ocr.md)).
 - **Filing to numbers:** a table row becomes a row in `financial_facts` if it passes validation, or in `review_queue` if it does not. Answers use only `financial_facts`.
 - **Current value:** the row whose `superseded_by` is null. The database allows only one per company, metric, period and basis.
 - **Question to answer:** citations are stored as JSON with the answer. They are checked by the citation verifier, not by a foreign key.

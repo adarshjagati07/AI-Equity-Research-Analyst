@@ -16,6 +16,11 @@ class Settings(BaseSettings):
     log_level: Literal["DEBUG", "INFO", "WARNING", "ERROR"] = "INFO"
     # Optional here so /health runs without a database; get_engine() fails clearly without it.
     database_url: SecretStr | None = None
+    # Only ingestion uses these; ingest/store.py fails clearly without them.
+    s3_endpoint_url: str | None = None
+    s3_access_key: SecretStr | None = None
+    s3_secret_key: SecretStr | None = None
+    s3_bucket: str | None = None
 
 
 @lru_cache

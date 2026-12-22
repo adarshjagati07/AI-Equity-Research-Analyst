@@ -9,6 +9,7 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "alembic>=1.20.1",
     "fastapi>=0.168.4",
+    "fastembed>=0.10.0",
     "pgvector>=0.5.1",
     "psycopg[binary]>=3.3.10",
     "pydantic>=2.14.4",
@@ -38,10 +39,21 @@ select = ["E", "F", "I", "UP", "B", "S"]
 testpaths = ["tests/unit"] # tests/integration needs Postgres, so it is run by name
 addopts = "-ra --strict-markers"
 
+[tool.uv]
+# "uv sync" installs both groups. The API image will use "uv sync --no-default-groups".
+default-groups = ["dev", "ingest"]
+
 [dependency-groups]
 dev = [
     "httpx>=0.29.0",
     "pre-commit>=4.7.0",
     "pytest>=9.2.0",
     "ruff>=0.17.8",
+]
+ingest = [
+    "boto3>=1.45.7",
+    "onnxruntime>=1.32.0",
+    "opencv-python-headless>=5.1.0.95",
+    "pymupdf>=2.3",
+    "rapidocr==3.10.1",
 ]

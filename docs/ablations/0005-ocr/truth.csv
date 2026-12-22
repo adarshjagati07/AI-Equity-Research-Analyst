@@ -1,0 +1,231 @@
+set,file,page,row,values
+build,RELIANCE_FY2026_Q4_quarterly_results,14,sales,"325,290 293,829 288,138 1,175,919 1,071,174"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,gst,"26,669 24,333 23,565 100,244 91,038"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,revenue,"298,621 269,496 264,573 1,075,675 980,136"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,other_income,"4,447 4,914 4,905 28,962 17,978"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,total_income,"303,068 274,410 269,478 1,104,637 998,114"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,materials,"128,985 108,346 107,347 443,101 422,127"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,purchases,"68,878 64,093 60,402 255,829 222,686"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,inventories,"3,179 (811) 2,621 (10,267) (15,124)"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,excise,"4,562 4,591 3,185 18,456 15,443"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,employees,"7,683 7,912 7,684 30,318 28,559"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,finance,"6,585 6,613 6,155 27,061 24,269"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,depreciation,"14,808 14,622 13,479 57,688 53,136"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,other_expenses,"41,193 39,347 39,502 159,289 141,001"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,total_expenses,"275,873 244,713 240,375 981,475 892,097"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,pbt,"27,195 29,697 29,103 123,162 106,017"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,current_tax,"844 3,139 2,906 9,736 12,758"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,deferred_tax,"5,735 4,391 3,763 17,816 12,472"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,pat,"20,616 22,167 22,434 95,610 80,787"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,associates,"(27) 123 177 144 522"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,pat_total,"20,589 22,290 22,611 95,754 81,309"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,oci_1,"(400) (123) (440) (337) (2,904)"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,oci_2,"69 18 71 84 438"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,oci_3,"(8,379) (872) 1,275 (14,623) (214)"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,oci_4,"1,519 410 (213) 3,329 244"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,oci_total,"(7,191) (567) 693 (11,547) (2,436)"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tci,"13,398 21,723 23,304 84,207 78,873"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,pat_owners,"16,971 18,645 19,407 80,775 69,648"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,pat_nci,"3,618 3,645 3,204 14,979 11,661"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,oci_owners,"(7,575) (543) 591 (11,937) (2,433)"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,oci_nci,"384 (24) 102 390 (3)"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tci_owners,"9,396 18,102 19,998 68,838 67,215"
+build,RELIANCE_FY2026_Q4_quarterly_results,14,tci_nci,"4,002 3,621 3,306 15,369 11,658"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,sales,"152,325 130,842 142,680 546,852 557,163"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,gst,"5,940 5,101 6,533 22,747 24,371"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,revenue,"146,385 125,741 136,147 524,105 532,792"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,other_income,"3,357 3,412 5,577 23,674 16,094"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,total_income,"149,742 129,153 141,724 547,779 548,886"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,materials,"109,426 87,540 95,945 370,973 384,021"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,purchases,"2,974 3,580 4,610 16,065 15,864"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,inventories,"(1,734) (2,664) (995) (6,750) (10,679)"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,excise,"4,562 4,591 3,185 18,456 15,443"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,employees,"2,504 2,759 2,276 9,681 8,690"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,finance,"1,467 1,473 2,058 6,904 10,054"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,depreciation,"4,069 4,434 4,464 17,105 17,981"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,other_expenses,"16,691 15,045 16,010 61,269 61,384"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,total_expenses,"139,959 116,758 127,553 493,703 502,758"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,pbt,"9,783 12,395 14,171 54,076 46,128"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,current_tax,"1,028 2,895 2,346 7,872 9,399"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,deferred_tax,"1,333 104 608 2,353 1,467"
+build,RELIANCE_FY2026_Q4_quarterly_results,28,pat,"7,422 9,396 11,217 43,851 35,262"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,sales,"283,548 273,252 258,027 556,800 515,850 1,071,174"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,gst,"24,650 24,592 22,546 49,242 44,152 91,038"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,revenue,"258,898 248,660 235,481 507,558 471,698 980,136"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,other_income,"4,482 15,119 4,876 19,601 8,859 17,978"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,total_income,"263,380 263,779 240,357 527,159 480,557 998,114"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,materials,"106,488 99,282 107,060 205,770 216,266 422,127"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,purchases,"65,276 57,582 52,824 122,858 102,825 222,686"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,inventories,"(8,421) (4,214) (6,982) (12,635) (12,731) (15,124)"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,excise,"4,275 5,028 3,946 9,303 8,379 15,443"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,employees,"7,491 7,232 6,649 14,723 13,720 28,559"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,finance,"6,827 7,036 6,017 13,863 11,935 24,269"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,depreciation,"14,416 13,842 12,880 28,258 26,476 53,136"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,other_expenses,"37,904 40,845 32,926 78,749 65,416 141,001"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,total_expenses,"234,256 226,633 215,320 460,889 432,286 892,097"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,pbt,"29,124 37,146 25,037 66,270 48,271 106,017"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,current_tax,"2,762 2,991 3,059 5,753 6,129 12,758"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,deferred_tax,"4,216 3,474 2,877 7,690 5,593 12,472"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,pat,"22,146 30,681 19,101 52,827 36,549 80,787"
+build,RELIANCE_FY2026_Q2_quarterly_results,10,associates,(54) 102 222 48 219 522
+build,RELIANCE_FY2026_Q2_quarterly_results,10,pat_total,"22,092 30,783 19,323 52,875 36,768 81,309"
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,interest,87182.50 87066.94 86779.34 348615.15 336367.43
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,int_a,64620.88 64114.01 64006.90 256192.47 251953.60
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,int_b,19931.22 20580.11 19733.02 82656.87 73912.07
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,int_c,1118.23 773.53 761.74 3457.06 3172.52
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,int_d,1512.17 1599.29 2277.68 6308.75 7329.24
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,other_income,29737.44 39860.33 33489.42 146847.66 134548.50
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,oth_a,27584.74 19991.48 25635.74 84160.02 78589.17
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,oth_b,2152.70 19868.85 7853.68 62687.64 55959.33
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,total_income,116919.94 126927.27 120268.76 495462.81 470915.93
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,int_expended,45220.44 45821.42 46986.21 185491.23 183894.20
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,opex,40587.82 50524.04 43903.80 181173.91 176605.07
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,op_1,9089.30 10300.49 8809.68 37604.81 34135.75
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,op_2,18170.74 27107.87 22543.14 92340.22 94437.39
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,op_3,13327.78 13115.68 12550.98 51228.88 48031.93
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,total_exp,85808.26 96345.46 90890.01 366665.14 360499.27
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,op_profit,31111.68 30581.81 29378.75 128797.67 110416.66
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,provisions,3440.05 3620.71 3805.36 26656.22 14174.61
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,pbt,27671.63 26961.10 25573.39 102141.45 96242.05
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,tax,6597.41 6270.06 6288.82 22921.99 22801.88
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,pat,21074.22 20691.04 19284.57 79219.46 73440.17
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,pat_before_mi,21074.22 20691.04 19284.57 79219.46 73440.17
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,minority,723.46 884.41 449.69 3193.49 2647.92
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,net_profit,20350.76 19806.63 18834.88 76025.97 70792.25
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,capital,1539.34 1538.46 765.22 1539.34 765.22
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,reserves,579975.02 517218.98
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,eps_basic,13.22 12.88 12.31 49.50 46.41
+build,HDFCBANK_FY2026_Q4_quarterly_results,11,eps_diluted,13.18 12.82 12.26 49.28 46.20
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,liab_1,1539.34 765.22
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,liab_2,4545.11 3805.19
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,liab_3,579975.02 517218.98
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,liab_4,22384.96 16359.04
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,liab_5,3099638.29 2710898.23
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,liab_6,588484.55 634605.57
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,liab_7,252977.53 188163.66
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,liab_8,358496.04 320601.53
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,liab_total,4908040.84 4392417.42
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,asset_1,200707.11 144390.25
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,asset_2,111218.94 105557.65
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,asset_3,1280216.29 1186472.89
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,asset_4,3050783.23 2724938.16
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,asset_5,16491.59 15257.94
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,asset_6,248623.68 215800.53
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,asset_total,4908040.84 4392417.42
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,cf_pat,76025.97 70792.25
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,cf_tax,22921.99 22801.88
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_0,98947.96 93594.13
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_1,4194.90 3805.23
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_2,7739.96 3909.10
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_3,986.17 87.07
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_4,(207.91) (22.03)
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_5,(7000.27) 8.00
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_6,14445.98 15385.24
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_floating,9000.00
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_7,3210.24 (1210.63)
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_8,2228.30 2086.05
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,adj_total,133545.33 117642.16
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,wc_1,(102572.73) (180362.67)
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,wc_2,(340270.74) (169918.22)
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,wc_3,388740.06 334010.95
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,wc_4,(29678.54) (10829.67)
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,wc_5,52338.92 13117.98
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,wc_6,34060.45 43289.99
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,wc_total,136162.75 146950.52
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,taxes_paid,(22656.37) (19708.68)
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,cf_operating,113506.38 127241.84
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,inv_1,(3889.97) (4075.89)
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,inv_2,527.56 100.72
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,inv_3,9806.00 192.00
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,inv_4,(80.87) (67.47)
+build,HDFCBANK_FY2026_Q4_quarterly_results,13,inv_total,6362.72 (3850.64)
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,interest,86993.84 87371.87 83001.72 174365.71 164547.92 336367.43
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,int_a,63309.67 64147.91 62707.35 127457.58 124583.17 251953.60
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,int_b,21328.37 20817.17 17826.68 42145.54 35300.75 73912.07
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,int_c,738.86 826.44 849.10 1565.30 1485.52 3172.52
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,int_d,1616.94 1580.35 1618.59 3197.29 3178.48 7329.24
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,other_income,31566.79 45683.10 38455.02 77249.89 73905.31 134548.50
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,oth_a,20510.43 16073.37 19108.13 36583.80 33714.86 78589.17
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,oth_b,11056.36 29609.73 19346.89 40666.09 40190.45 55959.33
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,total_income,118560.63 133054.97 121456.74 251615.60 238453.23 470915.93
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,int_expended,46740.86 47708.51 45414.21 94449.37 89993.71 183894.20
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,opex,40879.05 49183.00 48805.24 90062.05 95351.77 176605.07
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,op_1,9317.56 8897.46 8519.34 18215.02 16808.41 34135.75
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,op_2,18988.69 28072.92 28396.69 47061.61 55149.24 94437.39
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,op_3,12572.80 12212.62 11889.21 24785.42 23394.12 48031.93
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,total_exp,87619.91 96891.51 94219.45 184511.42 185345.48 360499.27
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,op_profit,30940.72 36163.46 27237.29 67104.18 53107.75 110416.66
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,provisions,4281.83 15313.63 3268.87 19595.46 6411.96 14174.61
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,pbt,26658.89 20849.83 23968.42 47508.72 46695.79 96242.05
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,tax,6295.12 3759.40 5340.98 10054.52 10880.30 22801.88
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,pat,20363.77 17090.43 18627.44 37454.20 35815.49 73440.17
+build,HDFCBANK_FY2026_Q2_quarterly_results,8,pat_before_mi,20363.77 17090.43 18627.44 37454.20 35815.49 73440.17
+build,TCS_FY2025_annual_report,180,nca_1,"10,978 9,376"
+build,TCS_FY2025_annual_report,180,nca_2,"1,546 1,564"
+build,TCS_FY2025_annual_report,180,nca_3,"9,275 7,886"
+build,TCS_FY2025_annual_report,180,nca_4,"1,860 1,832"
+build,TCS_FY2025_annual_report,180,nca_5,940 510
+build,TCS_FY2025_annual_report,180,nca_6,275 281
+build,TCS_FY2025_annual_report,180,nca_7,91 127
+build,TCS_FY2025_annual_report,180,nca_8,38 16
+build,TCS_FY2025_annual_report,180,nca_9,25 2
+build,TCS_FY2025_annual_report,180,nca_10,"2,731 3,272"
+build,TCS_FY2025_annual_report,180,nca_11,"3,578 3,403"
+build,TCS_FY2025_annual_report,180,nca_12,"1,569 1,600"
+build,TCS_FY2025_annual_report,180,nca_13,"3,712 3,596"
+build,TCS_FY2025_annual_report,180,nca_total,"36,618 33,465"
+build,TCS_FY2025_annual_report,180,ca_1,21 28
+build,TCS_FY2025_annual_report,180,ca_2,"30,689 31,481"
+build,TCS_FY2025_annual_report,180,ca_3,"50,142 44,434"
+build,TCS_FY2025_annual_report,180,ca_4,"8,904 9,143"
+build,TCS_FY2025_annual_report,180,ca_5,"8,342 9,016"
+build,TCS_FY2025_annual_report,180,ca_6,"7,121 4,270"
+build,TCS_FY2025_annual_report,180,ca_7,9 491
+build,TCS_FY2025_annual_report,180,ca_8,"2,742 1,703"
+build,TCS_FY2025_annual_report,180,ca_9,257 151
+build,TCS_FY2025_annual_report,180,ca_10,"14,784 12,267"
+build,TCS_FY2025_annual_report,180,ca_total,"1,23,011 1,12,984"
+build,TCS_FY2025_annual_report,180,total_assets,"1,59,629 1,46,449"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,oci_1,"(253) 439 (2,024) 186 (2,288) (2,904)"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,oci_2,"66 (69) 278 (3) 325 438"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,oci_3,"(5,340) (32) 314 (5,372) 993 (214)"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,oci_4,"1,387 13 (74) 1,400 (239) 244"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,oci_total,"(4,140) 351 (1,506) (3,789) (1,209) (2,436)"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tci,"17,952 31,134 17,817 49,086 35,559 78,873"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,pat_owners,"18,165 26,994 16,563 45,159 31,701 69,648"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,pat_nci,"3,927 3,789 2,760 7,716 5,067 11,661"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,oci_owners,"(4,185) 366 (1,335) (3,819) (1,011) (2,433)"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,oci_nci,"45 (15) (171) 30 (198) (3)"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tci_owners,"13,980 27,360 15,228 41,340 30,690 67,215"
+check,RELIANCE_FY2026_Q2_quarterly_results,10,tci_nci,"3,972 3,774 2,589 7,746 4,869 11,658"
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,interest,76610.02 76751.16 77460.11 307522.08 300517.04
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,int_a,60351.21 59953.80 60415.79 239762.46 238444.43
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,int_b,13923.99 14665.83 14427.17 58945.38 53319.69
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,int_c,879.41 570.33 601.12 2674.70 2506.31
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,int_d,1455.41 1561.20 2016.03 6139.54 6246.61
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,other_income,13198.88 13253.84 12027.88 62532.57 45632.28
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,total_income,89808.90 90005.00 89487.99 370054.65 346149.32
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,int_expended,43528.45 44136.16 45394.31 178836.04 177846.95
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,opex,18477.53 18771.04 17556.98 72660.33 68174.89
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,op_1,6227.72 7203.17 6115.94 26050.15 23900.53
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,op_2,12249.81 11567.87 11441.04 46610.18 44274.36
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,total_exp,62005.98 62907.20 62951.29 251496.37 246021.84
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,op_profit,27802.92 27097.80 26536.70 118558.28 100127.48
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,provisions,2609.57 2837.86 3193.05 23389.59 11649.42
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,pbt,25193.35 24259.94 23343.65 95168.69 88478.06
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,tax,5972.30 5606.19 5727.51 20497.40 21130.70
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,pat,19221.05 18653.75 17616.14 74671.29 67347.36
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,net_profit,19221.05 18653.75 17616.14 74671.29 67347.36
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,capital,1539.34 1538.46 765.22 1539.34 765.22
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,reserves,556816.45 496854.21
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,car,19.71% 19.87% 19.55% 19.71% 19.55%
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,eps_basic,12.49 12.13 11.52 48.62 44.15
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,eps_diluted,12.45 12.08 11.46 48.40 43.95
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,gross_npa,34061.19 35178.98 35222.64 34061.19 35222.64
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,net_npa,11169.54 11981.75 11320.43 11169.54 11320.43
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,gross_npa_pct,1.15% 1.24% 1.33% 1.15% 1.33%
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,net_npa_pct,0.38% 0.42% 0.43% 0.38% 0.43%
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,roa,0.48% 0.48% 0.48% 1.94% 1.91%
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,net_worth,546325.46 526944.57 488899.89 546325.46 488899.89
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,debt_equity,0.53 0.49 0.74 0.53 0.74
+check,HDFCBANK_FY2026_Q4_quarterly_results,1,debt_assets,11.21% 12.75% 14.01% 11.21% 14.01%

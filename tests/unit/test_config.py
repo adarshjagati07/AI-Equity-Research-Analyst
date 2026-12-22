@@ -6,7 +6,7 @@ from app.core.config import Settings
 
 @pytest.fixture(autouse=True)
 def clean_env(monkeypatch: pytest.MonkeyPatch) -> None:
-    for name in ("APP_ENV", "LOG_LEVEL", "DATABASE_URL"):
+    for name in ("APP_ENV", "LOG_LEVEL", "DATABASE_URL", "S3_ACCESS_KEY", "S3_SECRET_KEY"):
         monkeypatch.delenv(name, raising=False)
 
 
@@ -40,7 +40,8 @@ def test_env_example_loads() -> None:
     assert Settings(_env_file=".env.example").app_env == "local"
 
 
-def test_database_url_is_not_printed(monkeypatch: pytest.MonkeyPatch) -> None:
+def test_secrets_are_not_printed(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setenv("DATABASE_URL", "postgresql://user:hunter2@host/db")
+    monkeypatch.setenv("S3_SECRET_KEY", "hunter2")
 
     assert "hunter2" not in repr(Settings(_env_file=None))

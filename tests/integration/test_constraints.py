@@ -37,7 +37,7 @@ def filing(session: Session) -> Document:
     filing = document(company)
     session.add(filing)
     session.flush()
-    session.add(Page(document_id=filing.id, page_number=1, text="Net profit 48,797"))
+    session.add(page(filing))
     session.flush()
     return filing
 
@@ -52,6 +52,19 @@ def document(company: Company, **changes: object) -> Document:
         "content_hash": HASH,
     }
     return Document(**values | changes)
+
+
+def page(filing: Document, **changes: object) -> Page:
+    values = {
+        "document_id": filing.id,
+        "page_number": 1,
+        "text": "Net profit 48,797",
+        "text_method": "embedded",
+        "issues": [],
+        "unreadable_numbers": 0,
+        "parser_version": "1",
+    }
+    return Page(**values | changes)
 
 
 def fact(filing: Document, **changes: object) -> FinancialFact:
@@ -136,6 +149,23 @@ def test_bank_and_non_bank_can_map_one_alias_differently(
     session.flush()
     row = MetricAlias(metric="net_profit", alias="pat", is_bank=True)
     assert_rejected(session, row, "uq_metric_aliases_lower_alias_is_bank")
+
+
+@pytest.mark.parametrize(
+    ("changes", "constraint"),
+    [
+        ({"text_method": "guessed"}, "ck_pages_text_method"),
+        ({"issues": ["ocr_layer", "typo"]}, "ck_pages_issues"),
+        ({"text_method": "ocr"}, "ck_pages_ocr_has_engine"),
+        ({"text_method": "repaired"}, "ck_pages_ocr_has_engine"),
+        ({"ocr_engine": "rapidocr 3"}, "ck_pages_ocr_has_engine"),
+        ({"unreadable_numbers": -1}, "ck_pages_unreadable_numbers"),
+    ],
+)
+def test_page_must_say_how_it_was_read(
+    session: Session, filing: Document, changes: dict, constraint: str
+) -> None:
+    assert_rejected(session, page(filing, page_number=2, **changes), constraint)
 
 
 # --- Chunks and vectors ---
