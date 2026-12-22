@@ -27,6 +27,7 @@ TBD (measured, not estimated)
 - [0001: Repo tooling](docs/decisions/0001-repo-tooling.md)
 - [0002: Embedding model](docs/decisions/0002-embedding-model.md), with [measurements](docs/ablations/0002-embedding-model/README.md)
 - [0003: Database schema](docs/decisions/0003-database-schema.md)
+- [0004: Filings in the corpus](docs/decisions/0004-data-manifest.md), listed in [data/manifest.csv](data/manifest.csv)
 
 ## Run locally
 
@@ -37,6 +38,7 @@ cp .env.example .env            # then replace the placeholder passwords
 docker compose up -d --wait     # Postgres + pgvector, MinIO
 uv sync
 uv run alembic upgrade head     # create the tables
+uv run python -m app.db.seed    # load the 20 companies
 uv run pytest                   # unit tests, no database needed
 uv run pytest tests/integration # needs Postgres; uses its own temporary databases
 uv run uvicorn app.main:app --reload

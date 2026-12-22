@@ -1,0 +1,161 @@
+ticker,doc_type,fiscal_year,period,status,source_url,sha256,notes
+RELIANCE,annual_report,2024,FY,pending,https://www.ril.com/sites/default/files/2024-08/RIL-Integrated-Annual-Report-2023-24.pdf,,
+RELIANCE,annual_report,2025,FY,pending,https://www.ril.com/ar2024-25/pdf/RIL-Integrated-Annual-Report-2024-25.pdf,,Pages are double-page spreads
+RELIANCE,annual_report,2026,FY,pending,https://www.ril.com/reports/RIL-Integrated-Annual-Report-2025-26.pdf,,
+RELIANCE,quarterly_results,2026,Q2,pending,https://www.ril.com/sites/default/files/2025-10/SE_Financials.pdf,,"Stock exchange filing of 17 Oct 2025; reviewed, not audited"
+RELIANCE,quarterly_results,2026,Q4,pending,missing,,"Listed as 'Integrated Filing (Financial) for the quarter and year ended March 31, 2026' on https://www.ril.com/investors/shareholders-information/integrated-filing"
+RELIANCE,concall_transcript,2025,Q4,pending,https://www.ril.com/sites/default/files/2025-04/Q4_FY2024_25_Transcript.pdf,,"Media and analyst call, 25 Apr 2025"
+RELIANCE,concall_transcript,2026,Q4,pending,https://www.ril.com/sites/default/files/2026-04/24042026_RIL_Media_Analyst_Call_Transcript_Q4_FY2026.pdf,,"Media and analyst call, 24 Apr 2026"
+RELIANCE,investor_presentation,2026,Q4,pending,https://www.ril.com/sites/default/files/2026-04/FY2025-26_RIL_Analyst_Meeting.pdf,,
+TCS,annual_report,2024,FY,pending,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2023-24/ar/annual-report-2023-2024.pdf,,
+TCS,annual_report,2025,FY,pending,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2024-25/ar/annual-report-2024-2025.pdf,,
+TCS,annual_report,2026,FY,pending,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/ar/annual-report-2025-2026.pdf,,
+TCS,quarterly_results,2026,Q2,pending,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/q2/IND%20AS/Consolidated%20and%20Standalone.pdf,,"Ind AS, consolidated and standalone"
+TCS,quarterly_results,2026,Q4,pending,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/q4/IND%20AS/Consolidated%20and%20Standalone.pdf,,"Ind AS, consolidated and standalone"
+TCS,concall_transcript,2025,Q4,pending,"https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2024-25/q4/Management%20Commentary/Transcript%20of%20the%20Q4%202024-25%20Earnings%20Conference%20Call%20held%20at%201900%20hrs%20IST%20on%20Apr%2010,%202025.pdf",,
+TCS,concall_transcript,2026,Q4,pending,"https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/q4/Management%20Commentary/Transcript%20of%20the%20Q4%202025-26%20Earnings%20Conference%20Call%20held%20at%201900%20hrs%20IST%20on%20April%209,%202026.pdf",,
+TCS,investor_presentation,2026,Q4,pending,https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2025-26/q4/Presentations/Q4%202025-26%20Fact%20Sheet.pdf,,"TCS publishes a fact sheet, not a slide deck"
+INFY,annual_report,2024,FY,pending,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-24.pdf,,
+INFY,annual_report,2025,FY,pending,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-25.pdf,,
+INFY,annual_report,2026,FY,pending,https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf,,
+INFY,quarterly_results,2026,Q2,pending,https://www.infosys.com/investors/reports-filings/quarterly-results/2025-2026/q2/documents/q2-and-h1-fy26-financial-results-auditorsreports.pdf,,Ind AS results with auditors' reports
+INFY,quarterly_results,2026,Q4,pending,https://www.infosys.com/investors/reports-filings/quarterly-results/2025-2026/q4/documents/q4-and-12m-fy26-financial-results-auditorsreports.pdf,,Ind AS results with auditors' reports
+INFY,concall_transcript,2025,Q4,pending,https://www.infosys.com/investors/reports-filings/quarterly-results/2024-2025/q4/documents/transcripts/earningscall.pdf,,"Earnings call, not the press conference"
+INFY,concall_transcript,2026,Q4,pending,https://www.infosys.com/investors/reports-filings/quarterly-results/2025-2026/q4/documents/transcripts/earningscall.pdf,,"Earnings call, not the press conference"
+INFY,investor_presentation,2026,Q4,pending,https://www.infosys.com/investors/reports-filings/quarterly-results/2025-2026/q4/documents/fact-sheet.pdf,,"Fact sheet, not a slide deck. Its search title said 'Second Quarter, Fiscal 2023': check page 1 says Q4 FY26"
+HDFCBANK,annual_report,2024,FY,pending,https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2023-24/integrated-annual-report-2023-24.pdf,,First year after the merger with HDFC Ltd
+HDFCBANK,annual_report,2025,FY,pending,https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2024-25/HDFC_Bank_Annual_Report_2024_25-310202.pdf,,The bank revised this report in July 2025; check it is the revised version
+HDFCBANK,annual_report,2026,FY,pending,missing,,"Listed (18 Jul 2026, 17.75 MB) on https://www.hdfc.bank.in/about-us/investor-relations/annual-reports"
+HDFCBANK,quarterly_results,2026,Q2,pending,missing,,"Listed under 2025-2026, quarter 2 on https://www.hdfc.bank.in/about-us/investor-relations/financial-results; the results, not the press release"
+HDFCBANK,quarterly_results,2026,Q4,pending,missing,,"Listed under 2025-2026, quarter 4 on https://www.hdfc.bank.in/about-us/investor-relations/financial-results; the results, not the press release"
+HDFCBANK,concall_transcript,2025,Q4,pending,missing,,"Call held 19 Apr 2025; look under 2024-2025, quarter 4 on https://www.hdfc.bank.in/about-us/investor-relations/financial-results"
+HDFCBANK,concall_transcript,2026,Q4,pending,https://nsearchives.nseindia.com/corporate/HDFCBANK_24042026154113_SEintimationTranscriptofearningscall18April2026.pdf,,NSE copy; open it in a browser
+HDFCBANK,investor_presentation,2026,Q4,pending,https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/about-us/financial-results/2025-2026/quarter-4/q4fy26-earnings-presentation.pdf,,
+ICICIBANK,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+ICICIBANK,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+ICICIBANK,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+ICICIBANK,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+ICICIBANK,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ICICIBANK,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+ICICIBANK,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ICICIBANK,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+HINDUNILVR,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+HINDUNILVR,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+HINDUNILVR,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+HINDUNILVR,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+HINDUNILVR,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+HINDUNILVR,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+HINDUNILVR,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+HINDUNILVR,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ITC,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+ITC,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+ITC,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+ITC,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+ITC,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ITC,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+ITC,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ITC,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+MARUTI,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+MARUTI,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+MARUTI,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+MARUTI,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+MARUTI,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+MARUTI,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+MARUTI,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+MARUTI,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+M&M,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+M&M,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+M&M,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+M&M,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+M&M,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+M&M,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+M&M,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+M&M,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+SUNPHARMA,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+SUNPHARMA,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+SUNPHARMA,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+SUNPHARMA,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+SUNPHARMA,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+SUNPHARMA,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+SUNPHARMA,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+SUNPHARMA,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+DRREDDY,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+DRREDDY,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+DRREDDY,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+DRREDDY,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+DRREDDY,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+DRREDDY,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+DRREDDY,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+DRREDDY,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+TATASTEEL,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+TATASTEEL,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+TATASTEEL,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+TATASTEEL,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+TATASTEEL,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+TATASTEEL,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+TATASTEEL,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+TATASTEEL,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ULTRACEMCO,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+ULTRACEMCO,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+ULTRACEMCO,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+ULTRACEMCO,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+ULTRACEMCO,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ULTRACEMCO,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+ULTRACEMCO,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ULTRACEMCO,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+LT,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+LT,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+LT,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+LT,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+LT,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+LT,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+LT,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+LT,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+BHARTIARTL,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+BHARTIARTL,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+BHARTIARTL,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+BHARTIARTL,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+BHARTIARTL,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+BHARTIARTL,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+BHARTIARTL,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+BHARTIARTL,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+POWERGRID,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+POWERGRID,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+POWERGRID,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+POWERGRID,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+POWERGRID,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+POWERGRID,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+POWERGRID,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+POWERGRID,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ASIANPAINT,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+ASIANPAINT,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+ASIANPAINT,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+ASIANPAINT,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+ASIANPAINT,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ASIANPAINT,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+ASIANPAINT,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ASIANPAINT,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+TITAN,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+TITAN,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+TITAN,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+TITAN,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+TITAN,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+TITAN,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+TITAN,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+TITAN,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ETERNAL,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+ETERNAL,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+ETERNAL,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+ETERNAL,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+ETERNAL,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ETERNAL,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+ETERNAL,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+ETERNAL,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot
+INDIGO,annual_report,2024,FY,pending,missing,,Not searched yet; after the pilot
+INDIGO,annual_report,2025,FY,pending,missing,,Not searched yet; after the pilot
+INDIGO,annual_report,2026,FY,pending,missing,,Not searched yet; after the pilot
+INDIGO,quarterly_results,2026,Q2,pending,missing,,Not searched yet; after the pilot
+INDIGO,quarterly_results,2026,Q4,pending,missing,,Not searched yet; after the pilot
+INDIGO,concall_transcript,2025,Q4,pending,missing,,Not searched yet; after the pilot
+INDIGO,concall_transcript,2026,Q4,pending,missing,,Not searched yet; after the pilot
+INDIGO,investor_presentation,2026,Q4,pending,missing,,Not searched yet; after the pilot

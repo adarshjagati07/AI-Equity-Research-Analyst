@@ -1,0 +1,21 @@
+ticker,name,is_bank
+RELIANCE,Reliance Industries Ltd.,false
+TCS,Tata Consultancy Services Ltd.,false
+INFY,Infosys Ltd.,false
+HDFCBANK,HDFC Bank Ltd.,true
+ICICIBANK,ICICI Bank Ltd.,true
+HINDUNILVR,Hindustan Unilever Ltd.,false
+ITC,ITC Ltd.,false
+MARUTI,Maruti Suzuki India Ltd.,false
+M&M,Mahindra & Mahindra Ltd.,false
+SUNPHARMA,Sun Pharmaceutical Industries Ltd.,false
+DRREDDY,Dr. Reddy's Laboratories Ltd.,false
+TATASTEEL,Tata Steel Ltd.,false
+ULTRACEMCO,UltraTech Cement Ltd.,false
+LT,Larsen & Toubro Ltd.,false
+BHARTIARTL,Bharti Airtel Ltd.,false
+POWERGRID,Power Grid Corporation of India Ltd.,false
+ASIANPAINT,Asian Paints Ltd.,false
+TITAN,Titan Company Ltd.,false
+ETERNAL,Eternal Ltd.,false
+INDIGO,InterGlobe Aviation Ltd.,false
