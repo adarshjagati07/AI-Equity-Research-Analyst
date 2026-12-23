@@ -15,7 +15,7 @@ import pymupdf
 
 from ingest.manifest import RAW
 from ingest.parsers.ocr import cleaned, rapidocr, tesseract, vision
-from ingest.parsers.pdf import embedded_lines
+from ingest.parsers.pdf import embedded_lines, usual_steps
 from ingest.parsers.quality import DATE, REPAIRS, Word, confirm_numbers, number_runs, parse_number
 
 HERE = Path(__file__).parent
@@ -61,11 +61,12 @@ def main() -> None:
     engines = {"tesseract": tesseract, "vision": vision, "rapidocr": rapidocr}
     with tempfile.TemporaryDirectory() as folder:
         for key, region in REGIONS.items():
-            page = pymupdf.open(RAW / f"{key[1]}.pdf")[key[2] - 1]
+            document = pymupdf.open(RAW / f"{key[1]}.pdf")
+            page = document[key[2] - 1]
             readings = {
                 "embedded": [
                     word._replace(text=word.text.translate(REPAIRS))
-                    for line in embedded_lines(page)[0]
+                    for line in embedded_lines(page, usual_steps(document))[0]
                     for word in line
                 ]
             }

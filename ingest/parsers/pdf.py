@@ -1,8 +1,11 @@
 """Turn a PDF into page texts, and record how each text was obtained."""
 
 import re
-from collections.abc import Callable
+from collections import defaultdict
+from collections.abc import Callable, Iterator
 from dataclasses import dataclass, field
+from itertools import pairwise
+from statistics import median
 from typing import Any, NamedTuple
 
 import pymupdf
@@ -20,8 +23,10 @@ from ingest.parsers.quality import (
 )
 
 # Raise this when parsing, OCR or chunking changes: documents are then ingested again.
-PARSER_VERSION = "1"
+PARSER_VERSION = "2"
 
+# How far the next character usually starts from this one, by font and character.
+Steps = dict[tuple[str, str], float]
 Reader = Callable[[pymupdf.Page], tuple[list[Word], list[Word]]]
 
 
@@ -41,18 +46,22 @@ class Char(NamedTuple):
     size: float  # font size
     start: float  # along the direction of the text, which is upwards in a sideways table
     end: float
+    font: str
 
 
 def parse_pdf(
     data: bytes, read: Reader = ocr.read, engine: Callable[[], str] = ocr.engine_versions
 ) -> list[ParsedPage]:
     with pymupdf.open(stream=data, filetype="pdf") as document:
-        return [parse_page(page, read, engine) for page in document]
+        steps = usual_steps(document)
+        return [parse_page(page, steps, read, engine) for page in document]
 
 
-def parse_page(page: pymupdf.Page, read: Reader, engine: Callable[[], str]) -> ParsedPage:
+def parse_page(
+    page: pymupdf.Page, steps: Steps, read: Reader, engine: Callable[[], str]
+) -> ParsedPage:
     number = page.number + 1
-    lines, broken = embedded_lines(page)
+    lines, broken = embedded_lines(page, steps)
     words_found = [word.text for line in lines for word in line]
     if len(as_text(lines)) < 20:
         issue = "no_text"
@@ -106,31 +115,50 @@ def has_ocr_layer(page: pymupdf.Page) -> bool:
     return full_page and re.search(rb"\b3 Tr\b", page.read_contents()) is not None
 
 
-def embedded_lines(page: pymupdf.Page) -> tuple[list[list[Word]], bool]:
+def characters(page: pymupdf.Page) -> Iterator[list[Char]]:
+    """Every line as characters, read from MuPDF directly.
+
+    PyMuPDF's "rawdict" leaves out a line whose box has no width. In TCS's fonts that is a digit
+    on its own, such as the number of a note.
+    """
+    mupdf = pymupdf.mupdf
+    flags = pymupdf.TEXTFLAGS_RAWDICT & ~pymupdf.TEXT_PRESERVE_IMAGES | pymupdf.TEXT_INHIBIT_SPACES
+    text = page.get_textpage(flags=flags)  # a name keeps it in memory; without one, Python crashes
+    for block in text.this:
+        if block.m_internal.type == mupdf.FZ_STEXT_BLOCK_TEXT:
+            for line in block:
+                yield [to_char(char.m_internal, line.m_internal.dir) for char in line]
+
+
+def usual_steps(document: pymupdf.Document) -> Steps:
+    """The real width of each character, measured, because some fonts declare wrong widths.
+
+    A low percentile, because after the last letter of a word the step includes the gap.
+    """
+    seen: dict[tuple[str, str], list[float]] = defaultdict(list)
+    for page in document:
+        for line in characters(page):
+            for last, char in pairwise(line):
+                if not last.text.isspace() and not char.text.isspace() and last.size == char.size:
+                    seen[last.font, last.text].append((char.start - last.start) / last.size)
+    return {key: sorted(s)[len(s) // 10] for key, s in seen.items() if len(s) >= 10}
+
+
+def embedded_lines(page: pymupdf.Page, steps: Steps) -> tuple[list[list[Word]], bool]:
     """The PDF's own words, line by line, and whether a number may be split or joined wrongly.
 
     PyMuPDF's usual text guesses spaces from gaps. In fonts with wrong character widths that
     turns 1,318 into "1, 318", so words are rebuilt here from the position of each character.
     """
-    flags = pymupdf.TEXTFLAGS_RAWDICT & ~pymupdf.TEXT_PRESERVE_IMAGES | pymupdf.TEXT_INHIBIT_SPACES
     lines, doubtful = [], False
-    for block in page.get_text("rawdict", flags=flags)["blocks"]:
-        for line in block["lines"]:
-            chars = [
-                to_char(char, span["size"], line["dir"])
-                for span in line["spans"]
-                for char in span["chars"]
-            ]
-            words, doubt = split_line(chars, letter_gap=0.6)
-            # Some lines have no space characters at all; their gaps are all there is.
-            if any(len(word) > 30 and all(c.text.isalpha() for c in word) for word in words):
-                words, doubt = split_line(chars, letter_gap=0.15)
-            lines.append([to_word(word, page.rect) for word in words])
-            doubtful |= doubt
+    for chars in characters(page):
+        words, doubt = split_line(chars, steps)
+        lines.append([to_word(word, page.rect) for word in words])
+        doubtful |= doubt
     return lines, doubtful
 
 
-def split_line(chars: list[Char], letter_gap: float) -> tuple[list[list[Char]], bool]:
+def split_line(chars: list[Char], steps: Steps) -> tuple[list[list[Char]], bool]:
     """Split characters into words; distances are shares of the font size.
 
     Between digits, the distance from start to start decides, because it does not depend on the
@@ -139,6 +167,9 @@ def split_line(chars: list[Char], letter_gap: float) -> tuple[list[list[Char]], 
     """
     words: list[list[Char]] = []
     doubtful, last = False, None
+    # Headings such as "G O V E R N A N C E" have the same extra gap after every letter.
+    extras = [e for a, b in pairwise(chars) if (e := extra_gap(a, b, steps)) is not None]
+    spacing = max(0, median(extras)) if extras else 0
     for char in chars:
         if char.text.isspace():
             last = None
@@ -155,8 +186,10 @@ def split_line(chars: list[Char], letter_gap: float) -> tuple[list[list[Char]], 
                 doubtful |= not other_size and 0.78 < step < 0.95
             elif last.text in ".," and is_digit(char):
                 new_word = step > 0.5 and gap > 0.1
+            elif (extra := extra_gap(last, char, steps)) is not None:
+                new_word = extra - spacing > 0.15
             else:
-                new_word = gap > letter_gap
+                new_word = gap > 0.6
         if new_word:
             words.append([char])
         else:
@@ -165,16 +198,35 @@ def split_line(chars: list[Char], letter_gap: float) -> tuple[list[list[Char]], 
     return words, doubtful
 
 
-def to_char(char: dict[str, Any], size: float, direction: tuple[float, float]) -> Char:
-    box = pymupdf.Rect(char["bbox"])
-    dx, dy = direction
-    x, y = char["origin"]
-    end = max(corner.x * dx + corner.y * dy for corner in box.quad)
-    return Char(char["c"], box, size, x * dx + y * dy, end)
+def to_char(char: Any, direction: Any) -> Char:
+    quad = char.quad
+    corners = (quad.ul, quad.ur, quad.ll, quad.lr)
+    xs, ys = [corner.x for corner in corners], [corner.y for corner in corners]
+    box = pymupdf.Rect(min(xs), min(ys), max(xs), max(ys))
+    start = char.origin.x * direction.x + char.origin.y * direction.y
+    end = quad.ur.x * direction.x + quad.ur.y * direction.y
+    font = pymupdf.mupdf.ll_fz_font_name(char.font)
+    return Char(chr(char.c), box, char.size, start, end, font)
+
+
+def extra_gap(last: Char, char: Char, steps: Steps) -> float | None:
+    """How much further than usual a letter is from its neighbour; None if that is not known."""
+    usual = steps.get((last.font, last.text))
+    if usual is None or last.text.isspace() or char.text.isspace():
+        return None
+    if not (is_letter(last) or is_letter(char)):
+        return None
+    # Both must be wide: "fi" printed as one sign makes the usual step of "f" too short.
+    return min(char.start - last.end, char.start - last.start - usual * last.size) / last.size
 
 
 def is_digit(char: Char) -> bool:
     return char.text.translate(REPAIRS).isdigit()
+
+
+def is_letter(char: Char) -> bool:
+    """Not the look-alike letters that stand for digits; those must stay in their number."""
+    return char.text.translate(LIGATURES).isascii() and char.text.isalpha()
 
 
 def to_word(chars: list[Char], page: pymupdf.Rect) -> Word:

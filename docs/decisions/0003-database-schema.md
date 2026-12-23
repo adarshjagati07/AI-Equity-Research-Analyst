@@ -114,6 +114,10 @@ The simple layout fits even in the high case. These totals leave out facts, answ
 
 Decide in M3, using the real page counts from M2. If the expected total stays under about half the limit, keep the simple layout.
 
+### Decided in M3: keep the simple layout
+
+**Measured** on 2026-12-23 after ingesting the 32 pilot filings (4,937 pages, 11,924 chunks of up to 400 tokens; 11,889 after a later parser fix): `pages` and `chunks` take 45 MB with their indexes. The pilot has 12 annual reports and 20 shorter documents, a fifth of the planned 60 and 100, so 160 filings should need about **230 MB**, plus about 100 MB if M6 adds a vector index. That is under half the limit. Other companies' reports may be longer or shorter. Ingesting everything again leaves the old rows' space behind for a while: the same data then took 60 MB.
+
 ## Left out on purpose
 
 - **Vector index.** An exact scan over about 63,000 vectors may be fast enough. M6 will measure it before adding an index.

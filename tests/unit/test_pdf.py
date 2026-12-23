@@ -1,3 +1,7 @@
+import json
+import re
+from pathlib import Path
+
 import pymupdf
 
 from ingest.parsers.pdf import Char, ParsedPage, in_rows, parse_pdf, split_line, tidy
@@ -125,11 +129,11 @@ def test_tidy() -> None:
 def line(*parts: tuple[str, float] | tuple[str, float, float]) -> list[Char]:
     """Characters as (text, start, font size); the boxes have no width, as in TCS's fonts."""
     box = pymupdf.Rect()
-    return [Char(p[0], box, p[2] if len(p) > 2 else 10, p[1], p[1]) for p in parts]
+    return [Char(p[0], box, p[2] if len(p) > 2 else 10, p[1], p[1], "F") for p in parts]
 
 
 def split(chars: list[Char]) -> tuple[list[str], bool]:
-    words, doubtful = split_line(chars, letter_gap=0.6)
+    words, doubtful = split_line(chars, steps={})
     return ["".join(char.text for char in word) for word in words], doubtful
 
 
@@ -163,3 +167,62 @@ def test_sideways_table_keeps_its_columns_apart() -> None:
     [parsed] = parse_pdf(document.tobytes(), no_ocr)
 
     assert parsed.text.split()[-2:] == ["5.41", "1,458.66"]
+
+
+def test_words_without_space_characters_are_separated() -> None:
+    """Real case: Infosys Q4 FY26 results, page 22. Gaps are the only sign of a new word."""
+    lines = json.loads((Path(__file__).parent / "data/infy_no_spaces.json").read_text())
+    document = pymupdf.open()
+    page = document.new_page(width=900)
+    for row, line in enumerate(lines):
+        for char, start in zip(line["text"], line["starts"], strict=True):
+            page.insert_text((start, 100 + 12 * row), char, fontsize=9.2)
+
+    # A letter's usual step is learned from ten uses; the real filing has 27 pages for that.
+    filler = "Biggest agreement: getting eggs, bigger types of style, your year, eyes, buyers"
+    document.new_page().insert_text((50, 50), filler)
+
+    parsed = parse_pdf(document.tobytes(), no_ocr)[0]
+
+    assert (
+        re.findall(r"[A-Za-z]+", parsed.text.splitlines()[0])
+        == (
+            "The Board of Directors in the meeting held on October declared an interim dividend of "
+            "per equity share The record date for the payment was October"
+        ).split()
+    )
+
+
+def test_letter_with_a_wrong_width_does_not_split_a_word() -> None:
+    """In TCS's fonts the "w" of "farewell" ends far too early."""
+    chars = line(("e", 0), ("w", 5), ("e", 12.5), ("n", 20), ("o", 25))
+
+    words, _ = split_line(chars, {("F", "e"): 0.5, ("F", "w"): 0.75, ("F", "n"): 0.5})
+
+    assert ["".join(char.text for char in word) for word in words] == ["ewe", "no"]
+
+
+def test_letter_spaced_heading_stays_in_words() -> None:
+    starts = zip("OUR CODE", range(0, 80, 7), strict=False)
+    steps = {("F", letter): 0.5 for letter in "OURCDE"}
+
+    words, _ = split_line(line(*starts), steps)
+
+    assert ["".join(char.text for char in word) for word in words] == ["OUR", "CODE"]
+
+
+def test_digit_without_a_width_is_not_lost() -> None:
+    """As in TCS's fonts, where a note number standing alone went missing."""
+    document = pymupdf.open()
+    page = document.new_page()
+    page.insert_text((50, 50), "Average age of the directors")
+    page.insert_text((50, 90), "8")
+    [(font, *_)] = page.get_fonts()
+    widths = " ".join("0" if chr(code) == "8" else "500" for code in range(32, 127))
+    document.xref_set_key(font, "FirstChar", "32")
+    document.xref_set_key(font, "LastChar", "126")
+    document.xref_set_key(font, "Widths", f"[{widths}]")
+
+    [parsed] = parse_pdf(document.tobytes(), no_ocr)
+
+    assert parsed.text.split()[-1] == "8"

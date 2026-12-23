@@ -2,7 +2,7 @@
 
 Answers questions about Indian listed companies from their public filings, with every number cited to a document and page.
 
-> **Status:** in development. The database schema and the ingestion code are in place; running it on the first filings, then fact extraction, the agent and evals come next.
+> **Status:** in development. Ingestion works and has processed the first 32 filings (4 companies, 4,937 pages); fact extraction, the agent and evals come next.
 
 **Demo:** TBD
 
@@ -58,12 +58,15 @@ To contribute, also run `uv run pre-commit install`, which turns on the secret s
 ## Limitations
 
 - Only the health endpoint works today.
+- Two TCS annual reports have damaged fonts: about 14% of the numbers on their repaired pages could not be confirmed and are stored as `[unreadable]`.
+- The HDFC Bank and Reliance results filings are scans: 4-11% of their numbers could not be confirmed and are stored as `[unreadable]`.
+- On some graphic-heavy pages, the order of the stored text can put a number next to the wrong label.
 - Planned v1 scope is 20 Nifty 50 companies over 3 fiscal years.
 - Not investment advice: no buy, sell or hold calls and no price targets.
 
 ## Roadmap
 
-Ingestion, fact extraction, LLM gateway, tools, agent, API, evals, public demo.
+Fact extraction, LLM gateway, tools, agent, API, evals, public demo.
 
 ## License
 
