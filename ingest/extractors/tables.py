@@ -107,13 +107,17 @@ def halves(words: list[Word], height: float, gap: float) -> list[list[Word]]:
 
 
 def to_lines(words: list[Word], height: float, gap: float) -> list[Line]:
+    return join_labels([to_line(row, gap) for row in rows_of(words, height)])
+
+
+def rows_of(words: list[Word], height: float) -> list[list[Word]]:
     rows: list[list[Word]] = []
     for word in sorted(words, key=middle):
         if rows and middle(word) - median(map(middle, rows[-1])) < 0.35 * height:
             rows[-1].append(word)
         else:
             rows.append([word])
-    return join_labels([to_line(row, gap) for row in rows])
+    return rows
 
 
 def to_line(words: list[Word], gap: float) -> Line:

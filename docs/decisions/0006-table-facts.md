@@ -46,6 +46,13 @@ They print current and deferred tax in this statement, but no total. That concer
 
 This is the only calculated fact in the first set.
 
+### What a header must say
+
+- **Period:** exactly one length (quarter, half-year, nine months, year, or "as at") and one end date, printed over that column. A year such as "2024-25" says both. An end date that is not the last day of the month, or does not fit the length, gives no period.
+- An `[unreadable]` day is accepted only when the month and year are readable and the month is March, June, September or December, because a reported period ends on the last day of one of these. Any other month, or an unreadable month or year, gives no period.
+- **Basis:** in the title above the table, or else at the top of the page. A title that names both gives none.
+- **Unit:** in brackets above the table. The ₹ sign may be missing, because scans and some fonts lose it. A dollar, euro or pound sign gives no unit.
+
 ### Planned, not dropped
 
 | Work | Why it comes later |
