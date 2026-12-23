@@ -60,7 +60,7 @@ To contribute, also run `uv run pre-commit install`, which turns on the secret s
 - Only the health endpoint works today.
 - Two TCS annual reports have damaged fonts: about 14% of the numbers on their repaired pages could not be confirmed and are stored as `[unreadable]`.
 - The HDFC Bank and Reliance results filings are scans: 4-11% of their numbers could not be confirmed and are stored as `[unreadable]`.
-- On some graphic-heavy pages, the order of the stored text can put a number next to the wrong label.
+- Stored page text can be out of visual order, or lose blank cells and dashes, in tables as well as graphics. A value can then read against the wrong label or period.
 - Planned v1 scope is 20 Nifty 50 companies over 3 fiscal years.
 - Not investment advice: no buy, sell or hold calls and no price targets.
 
