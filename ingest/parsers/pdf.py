@@ -38,6 +38,8 @@ class ParsedPage:
     issues: list[str] = field(default_factory=list)
     unreadable_numbers: int = 0
     ocr_engine: str | None = None
+    # The words behind the text, with their positions. Tables are read from these (ADR 0006).
+    words: list[Word] = field(default_factory=list, repr=False)
 
 
 class Char(NamedTuple):
@@ -73,13 +75,13 @@ def parse_page(
             issues = ["garbled_digits"] * garbled + ["broken_spacing"] * broken
             return repaired_page(number, lines, issues, read(page)[0], engine())
         issues = ["malformed_number"] if any(map(is_malformed, words_found)) else []
-        return ParsedPage(number, tidy(as_text(lines)), issues=issues)
+        return ParsedPage(number, tidy(as_text(lines)), issues=issues, words=sum(lines, []))
 
     words, others = read(page)
     if not words:
         # Nothing to read. A short text such as a page number is kept if it was real text.
         if issue == "no_text" and words_found:
-            return ParsedPage(number, tidy(as_text(lines)))
+            return ParsedPage(number, tidy(as_text(lines)), words=sum(lines, []))
         return ParsedPage(number, "", "none", ["blank"])
     confirmed, unreadable = confirm_numbers(words, others)
     # OCR can turn a whole number into a letter: "(3)" was read as "(ε)".
@@ -87,7 +89,9 @@ def parse_page(
         if has_foreign_letter(word.text):
             confirmed[index] = word._replace(text=UNREADABLE)
             unreadable += 1
-    return ParsedPage(number, tidy(in_rows(confirmed)), "ocr", [issue], unreadable, engine())
+    return ParsedPage(
+        number, tidy(in_rows(confirmed)), "ocr", [issue], unreadable, engine(), confirmed
+    )
 
 
 def repaired_page(
@@ -103,7 +107,9 @@ def repaired_page(
         confirmed, replaced = confirm_numbers(words, ocr_words)
         unreadable += replaced
         result.append(confirmed)
-    return ParsedPage(number, tidy(as_text(result)), "repaired", issues, unreadable, engine)
+    return ParsedPage(
+        number, tidy(as_text(result)), "repaired", issues, unreadable, engine, sum(result, [])
+    )
 
 
 def has_ocr_layer(page: pymupdf.Page) -> bool:

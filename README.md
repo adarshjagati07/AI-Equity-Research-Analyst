@@ -29,6 +29,7 @@ TBD (measured, not estimated)
 - [0003: Database schema](docs/decisions/0003-database-schema.md)
 - [0004: Filings in the corpus](docs/decisions/0004-data-manifest.md), listed in [data/manifest.csv](data/manifest.csv)
 - [0005: Reading scanned pages](docs/decisions/0005-ocr.md) (proposed), with [measurements](docs/ablations/0005-ocr/README.md)
+- [0006: Financial facts from tables](docs/decisions/0006-table-facts.md)
 
 ## Run locally
 
